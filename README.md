@@ -25,9 +25,19 @@ The timestamps above are filesystem metadata from the supplied folder, not verif
 
 GitHub normalizes special and non-alphanumeric characters in uploaded asset filenames. Its API therefore reports the downloadable names as `EUROPA-._vN.html`; each asset's display label and `versions/vN/SOURCE.txt` retain the original filename. The attached file bytes are unchanged, as confirmed by their SHA-256 digests.
 
-### Preview and use
+### Screenshots
 
-No verified screenshots or live preview are included. To try a version, download its HTML asset from the linked release and open it in a modern browser. The files are large (about 32–80 MiB); loading may take time. Runtime behavior has not been tested.
+| Night lighting | Day-lit relief |
+|:--|:--|
+| ![Night map view with VIIRS city lights and rendering controls](assets/screenshots/night-lights.png) | ![Day-lit Europe relief map with geographic labels and overlay settings](assets/screenshots/terrain-day.png) |
+| A night-time map appearance with VIIRS lights and display controls. | A day-lit relief view with geographic labels and map controls. |
+
+| Vintage geology | Blue-green relief |
+|:--|:--|
+| ![Vintage geological map appearance with an atlas frame](assets/screenshots/vintage-geology.png) | ![Blue-green relief map appearance with geographic labels](assets/screenshots/reliefviz-day.png) |
+| A geological-map style with a historic atlas-like frame. | A blue-green relief style with geographic labels and display controls. |
+
+To try a version, download its HTML asset from the linked release and open it in a modern browser. The files are large (about 32–80 MiB); loading may take time. Runtime behavior has not been tested.
 
 ### Dependencies and safety
 
@@ -47,9 +57,19 @@ No license, author attribution, or copyright statement could be verified in the 
 
 GitHub 会规范化上传资产文件名中的特殊字符和非字母数字字符，因此 API 中的可下载文件名显示为 `EUROPA-._vN.html`；每个附件的显示标签及 `versions/vN/SOURCE.txt` 保留原始文件名。附件字节未改变，SHA-256 校验一致。
 
-### 预览与使用
+### 界面截图
 
-没有纳入未经核实的截图或在线预览。可从对应 Release 下载 HTML 文件，并用现代浏览器打开体验。文件约 32–80 MiB，加载可能需要时间；本次未运行或验证页面行为。
+| 夜间灯光 | 日间地势 |
+|:--|:--|
+| ![带有 VIIRS 城市灯光和渲染控制项的夜间地图界面](assets/screenshots/night-lights.png) | ![带有地理标注和图层设置的欧洲日间地势图](assets/screenshots/terrain-day.png) |
+| 夜间地图外观，显示 VIIRS 灯光与显示控制项。 | 日间地势图外观，显示地理标注与地图控制项。 |
+
+| 复古地质图 | 蓝绿色浮雕 |
+|:--|:--|
+| ![带有仿古地图边框的地质地图样式](assets/screenshots/vintage-geology.png) | ![带有地理标注的蓝绿色浮雕地图样式](assets/screenshots/reliefviz-day.png) |
+| 地质地图样式，采用仿古地图册式边框。 | 蓝绿色地势浮雕样式，显示地理标注与显示控制项。 |
+
+可从对应 Release 下载 HTML 文件，并用现代浏览器打开体验。文件约 32–80 MiB，加载可能需要时间；本次未运行或验证页面行为。
 
 ### 依赖与安全
 
