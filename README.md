@@ -23,6 +23,8 @@ This repository archives five differently sized and hashed HTML snapshots whose 
 
 The timestamps above are filesystem metadata from the supplied folder, not verified creation or publication dates. GitHub displays the actual publication time for each release; no dates have been backdated or staggered to imply daily maintenance.
 
+GitHub normalizes special and non-alphanumeric characters in uploaded asset filenames. Its API therefore reports the downloadable names as `EUROPA-._vN.html`; each asset's display label and `versions/vN/SOURCE.txt` retain the original filename. The attached file bytes are unchanged, as confirmed by their SHA-256 digests.
+
 ### Preview and use
 
 No verified screenshots or live preview are included. To try a version, download its HTML asset from the linked release and open it in a modern browser. The files are large (about 32–80 MiB); loading may take time. Runtime behavior has not been tested.
@@ -42,6 +44,8 @@ No license, author attribution, or copyright statement could be verified in the 
 ### 版本与完整性
 
 上表列出原文件名、字节数、SHA-256，以及源目录记录的文件系统修改时间。修改时间只是本地文件元数据，不能证明版本的真实创建或发布时间。每个版本都有独立的 `v2`–`v6` Release；GitHub 页面显示实际发布时间。没有回填日期或错开发布来伪装每日维护。
+
+GitHub 会规范化上传资产文件名中的特殊字符和非字母数字字符，因此 API 中的可下载文件名显示为 `EUROPA-._vN.html`；每个附件的显示标签及 `versions/vN/SOURCE.txt` 保留原始文件名。附件字节未改变，SHA-256 校验一致。
 
 ### 预览与使用
 
