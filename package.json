@@ -1,0 +1,53 @@
+{
+  "name": "europa-europe-relief-map",
+  "version": "1.0.0",
+  "description": "Interactive 3D topographic relief, IGME5000 geology, VIIRS night-lights, and historical borders map of Europe built with Three.js, custom GLSL shaders, and React 19.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://mymelina.github.io/europa-europe-relief-map/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mymelina/europa-europe-relief-map.git"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "glsl",
+    "3d-map",
+    "europe",
+    "topographic-map",
+    "geology",
+    "igme5000",
+    "dem",
+    "react",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "build:singlefile": "vite build --mode singlefile",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "lucide-react": "^1.82.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "5.1.1",
+    "proj4": "^2.23.0",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}

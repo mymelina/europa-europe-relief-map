@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+*.bin
+scripts/tiles/
+scripts/igme/
+scripts/history/
+_v1_backup/
+*.local
