@@ -26,6 +26,15 @@ https://github.com/user-attachments/assets/016ad887-cb65-420e-86b2-d68794e60ef9
 >
 > **Resolution Disclaimer**: Due to GitHub's 100 MB per-file limit and web loading performance, the live web preview ships with an **8192×7904 (~64.75 Mpx, 33.7 MB)** lossless 16-bit DEM downsampled 2× in elevation space from the master grid. It **does not** reach the full **16384×15808 (259 Mpx / 2.59 亿像素, 106 MB)** local master fidelity.
 
+### Screenshots
+
+![EUROPA 3D Relief Overview](./docs/screenshots/preview-01.jpg)
+
+| | |
+| :---: | :---: |
+| ![EUROPA View 2](./docs/screenshots/preview-02.jpg) | ![EUROPA View 3](./docs/screenshots/preview-03.jpg) |
+| ![EUROPA View 4](./docs/screenshots/preview-04.jpg) | ![EUROPA View 5](./docs/screenshots/preview-05.jpg) |
+
 ### Key Features
 
 - **Custom Browser-Side 16-Bit DEM Codec**: Streams and decodes a Paeth-predicted, ZigZag byte-plane `deflate-raw` heightfield (`src/engine/data.ts`) with 3 selectable GPU quality tiers (Smooth / Balanced / Ultra).
