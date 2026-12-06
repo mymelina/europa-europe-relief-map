@@ -16,6 +16,11 @@ An open-source, interactive **3D topographic relief, geology, and historical bor
 
 ### Live Demo & Resolution Note
 
+
+https://github.com/user-attachments/assets/016ad887-cb65-420e-86b2-d68794e60ef9
+
+
+
 > **[Launch Interactive 3D Map of Europe](https://mymelina.github.io/europa-europe-relief-map/)**  
 > *(Requires a modern browser with WebGL2 enabled. Supports automatic **English / 中文** UI switching.)*
 >
