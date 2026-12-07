@@ -499,7 +499,7 @@ export default function App() {
 
       {/* loading */}
       <div className={cn("absolute inset-0 z-50 flex flex-col items-center justify-center bg-[#05080e] transition-opacity duration-700", loading.show ? "opacity-100" : "pointer-events-none opacity-0")}>
-        <div className="font-serif text-4xl font-bold tracking-[0.2em] text-white">europa-europe-relief-map</div>
+        <div className="font-serif text-4xl font-bold tracking-[0.2em] text-white">europe-relief-map</div>
         <div className="mt-2 text-xs tracking-[0.25em] text-amber-200/80">{t("EUROPA · 欧洲三维立体地势图", "EUROPA · 3D Topographic Relief Map of Europe")}</div>
         <div className="mt-10 h-[3px] w-72 overflow-hidden rounded-full bg-white/10">
           <div className="h-full rounded-full bg-gradient-to-r from-amber-200 to-amber-500 transition-all duration-500" style={{ width: `${Math.max(4, loading.p * 100)}%` }} />

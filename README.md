@@ -1,10 +1,10 @@
-# europa-europe-relief-map · EUROPA 3D Topographic Relief Map
+# europe-relief-map · EUROPA 3D Topographic Relief Map
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Three.js](https://img.shields.io/badge/Three.js-0.170-black?logo=threedotjs&logoColor=white)](https://threejs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-22c55e)](https://mymelina.github.io/europa-europe-relief-map/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-22c55e)](https://mymelina.github.io/europe-relief-map/)
 
 [English](#english) · [简体中文](#简体中文)
 
@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/016ad887-cb65-420e-86b2-d68794e60ef9
 
 
 
-> **[Launch Interactive 3D Map of Europe](https://mymelina.github.io/europa-europe-relief-map/)**  
+> **[Launch Interactive 3D Map of Europe](https://mymelina.github.io/europe-relief-map/)**  
 > *(Requires a modern browser with WebGL2 enabled. Supports automatic **English / 中文** UI switching.)*
 >
 > **Resolution Disclaimer**: Due to GitHub's 100 MB per-file limit and web loading performance, the live web preview ships with an **8192×7904 (~64.75 Mpx, 33.7 MB)** lossless 16-bit DEM downsampled 2× in elevation space from the master grid. It **does not** reach the full **16384×15808 (259 Mpx / 2.59 亿像素, 106 MB)** local master fidelity.
@@ -50,8 +50,8 @@ https://github.com/user-attachments/assets/016ad887-cb65-420e-86b2-d68794e60ef9
 ### Local Development
 
 ```bash
-git clone https://github.com/mymelina/europa-europe-relief-map.git
-cd europa-europe-relief-map
+git clone https://github.com/mymelina/europe-relief-map.git
+cd europe-relief-map
 npm install
 npm run dev
 ```
@@ -78,14 +78,14 @@ npm run build
 
 ### 在线体验与精度声明
 
-- **[点击直接打开在线欧洲 3D 地图（GitHub Pages）](https://mymelina.github.io/europa-europe-relief-map/)**（支持一键切换 **中文 / English** 界面）
+- **[点击直接打开在线欧洲 3D 地图（GitHub Pages）](https://mymelina.github.io/europe-relief-map/)**（支持一键切换 **中文 / English** 界面）
 - **精度说明**：受限于 GitHub 单文件 100 MB 上限及网页加载速度，**在线预览版采用由原图 2× 高程空间重采样生成的 `8192×7904`（约 6,475 万像素，33.7 MB）高清 DEM**，**无法达到原版 `16384×15808`（2.59 亿像素，106 MB）的本地极致精度**。
 
 ### 本地运行
 
 ```bash
-git clone https://github.com/mymelina/europa-europe-relief-map.git
-cd europa-europe-relief-map
+git clone https://github.com/mymelina/europe-relief-map.git
+cd europe-relief-map
 npm install
 npm run dev
 ```

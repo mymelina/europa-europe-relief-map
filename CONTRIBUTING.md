@@ -1,4 +1,4 @@
-# Contributing to europa-europe-relief-map
+# Contributing to europe-relief-map
 
 Thank you for your interest in contributing!
 

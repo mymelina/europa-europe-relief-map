@@ -1,13 +1,13 @@
 {
-  "name": "europa-europe-relief-map",
+  "name": "europe-relief-map",
   "version": "1.0.0",
   "description": "Interactive 3D topographic relief, IGME5000 geology, VIIRS night-lights, and historical borders map of Europe built with Three.js, custom GLSL shaders, and React 19.",
   "license": "MIT",
   "type": "module",
-  "homepage": "https://mymelina.github.io/europa-europe-relief-map/",
+  "homepage": "https://mymelina.github.io/europe-relief-map/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mymelina/europa-europe-relief-map.git"
+    "url": "https://github.com/mymelina/europe-relief-map.git"
   },
   "keywords": [
     "threejs",

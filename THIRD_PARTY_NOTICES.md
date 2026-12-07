@@ -1,7 +1,7 @@
 # Third-Party Notices & License Separation
 
 ## Code License
-All original source code in **europa-europe-relief-map** (`src/`, `scripts/`) is released under the [MIT License](./LICENSE).
+All original source code in **europe-relief-map** (`src/`, `scripts/`) is released under the [MIT License](./LICENSE).
 
 ## Open-Source Dependencies
 - **Three.js** — MIT License (https://github.com/mrdoob/three.js)
